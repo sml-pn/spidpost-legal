@@ -82,7 +82,7 @@ jobs:
           PUBLIC_VIDEO_BASE_URL=${{ secrets.PUBLIC_VIDEO_BASE_URL }}
           LIMITE_DIARIO=16
           MINUTOS_APERTADO=60
-          REUSO_ATIVO=1
+          REUSO_ATIVO=0
           REUSO_MIN_DIAS=14
           REUSO_MAX_IDADE_DIAS=30
           EOF
