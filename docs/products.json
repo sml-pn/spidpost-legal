@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T19:31:14.890Z",
-  "total": 58,
+  "updated_at": "2026-11-29T20:02:38.221Z",
+  "total": 57,
   "produtos": [
     {
       "id": 77,
@@ -799,20 +799,6 @@
       "economia_fmt": "R$ 647,86",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_861212-MLA99932433553_112025-F-bicicleta-aro-29-gts-dexter-24-marchas-freio-a-disco-cor-grafite-com-preto-tamanho-do-quadro-21-xl.jpg",
       "affiliate_url": "https://meli.la/2veuxgu"
-    },
-    {
-      "id": 54,
-      "name": "Bicicleta Aro 29 Highlevel Aço Carbono Freios Disco Suspensão 21v Cor Preto - Azul - Rosa",
-      "category": "brinquedos",
-      "price": 745,
-      "original_price": 899,
-      "desconto": 17,
-      "economia": 154,
-      "preco_fmt": "R$ 745,00",
-      "original_fmt": "R$ 899,00",
-      "economia_fmt": "R$ 154,00",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_730438-MLA86165971674_062025-F-bicicleta-aro-29-highlevel-aco-carbono-freios-disco-suspenso-21v-cor-preto-azul-rosa.jpg",
-      "affiliate_url": "https://meli.la/1rMd97G"
     }
   ]
 }
