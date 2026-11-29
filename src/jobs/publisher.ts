@@ -15,6 +15,7 @@ import { publicarReel, publicarStoryVideo, publicarFeedImagem, comentarPost } fr
 import { slotAtual, getPending, setPending, clearPending, proximoBackoff, ensureScheduleTable, markSlotUsado } from '../lib/schedule.js';
 import { uploadImageKit } from '../services/imagekit.js';
 import { renovarToken, enviarParaRascunho } from '../services/tiktok.js';
+import { reaproveitar } from './reuse.js';
 
 const MINUTOS_ENTRE_POSTS   = Number(process.env.FORCE_MINUTOS || 40);
 const MINUTOS_APERTADO      = Number(process.env.MINUTOS_APERTADO || 60);
@@ -117,9 +118,12 @@ function podePublicarAgora(): { ok: boolean; motivo?: string; minutosAte?: numbe
     ORDER BY posted_at DESC LIMIT 1
   `).get() as any;
 
-  if (!ultimo?.posted_at) return { ok: true };
+  let _ult: string | null = ultimo?.posted_at ?? null;
+  const _pl = db.prepare(`SELECT MAX(datetime(posted_at)) AS p FROM posts_log`).get() as any;
+  if (_pl?.p) { const _iso = String(_pl.p).replace(' ', 'T') + 'Z'; if (!_ult || new Date(_iso).getTime() > new Date(_ult).getTime()) _ult = _iso; }
+  if (!_ult) return { ok: true };
 
-  const diffMin = (Date.now() - new Date(ultimo.posted_at).getTime()) / 1000 / 60;
+  const diffMin = (Date.now() - new Date(_ult).getTime()) / 1000 / 60;
 
   if (diffMin < minutosExigidos) {
     const modo = apertado ? ' [MODO APERTADO]' : '';
@@ -376,6 +380,7 @@ const slot = _stale ? 'STALE-MODE' : slotAtual();
 
   if (!produto) {
     console.log('Nenhum produto disponivel (todos em backoff ou nenhum READY).');
+    try { if (!estaEmModoApertado() && await reaproveitar(slotParaPublicar)) { clearPending(); if (slotParaPublicar) markSlotUsado(slotParaPublicar); } } catch (e) { console.log('[reuso] erro:', (e as Error).message); }
     return;
   }
 
