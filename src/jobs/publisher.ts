@@ -378,7 +378,13 @@ const slot = _stale ? 'STALE-MODE' : slotAtual();
         // [PRECO] O preco gravado no video tem de bater com o preco atual do produto
     {
       const _rs = db.prepare(`SELECT id, reel_url FROM renders WHERE product_id = ? AND status IN ('READY', 'POSTED') AND reel_path NOT LIKE '%feed-%' ORDER BY id DESC LIMIT 2`).all(c.id) as any[];
-      const _ruim = _rs.filter((x: any) => !precoConfere(precoDoVideo(x.reel_url), c.price));
+      const _ruim = _rs.filter((x: any) => { const _p = precoDoVideo(x.reel_url); return !!c.price && _p !== null && !precoConfere(_p, c.price); });
+      const _desc = _rs.filter((x: any) => !c.price || precoDoVideo(x.reel_url) === null);
+      if (_ruim.length === 0 && _desc.length > 0) {
+        console.log(`  [preco] Produto ${c.id}: preco do video desconhecido - ignorado sem apagar nada`);
+        db.prepare(`UPDATE products SET status = ?, updated_at = datetime('now') WHERE id = ?`).run(c.status, c.id);
+        continue;
+      }
       if (_ruim.length > 0) {
         console.log(`  [preco] Produto ${c.id}: video com preco diferente do atual (R$ ${c.price}) - descartado, sera renderizado de novo`);
         for (const x of _ruim) db.prepare(`UPDATE renders SET status = 'DELETED' WHERE id = ?`).run(x.id);
