@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-11-29T17:01:35.627Z",
+  "updated_at": "2026-11-29T17:32:30.550Z",
   "total": 59,
   "produtos": [
+    {
+      "id": 77,
+      "name": "Escorredor De Louças Rack Aço Carbono Para Bancada Com Bandeja Porta-talheres E Bico De Escoamento",
+      "category": "casa",
+      "price": 149.9,
+      "original_price": null,
+      "desconto": 0,
+      "economia": 0,
+      "preco_fmt": "R$ 149,90",
+      "original_fmt": null,
+      "economia_fmt": null,
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_758976-MLA118528466423_092026-F-escorredor-de-loucas-rack-aco-carbono-para-bancada-com-bandeja-porta-talheres-e-bico-de-escoamento-preto.jpg",
+      "affiliate_url": "https://meli.la/1vgEYfP"
+    },
     {
       "id": 168,
       "name": "Mini Moto Elétrica Infantil 6v Preto Triciclo 3 Rodas Com Luz E Sons",
@@ -519,20 +533,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_850654-MLB114296752989_072026-F-suporte-organizador-8-xicaras-suspenso-armario-prateleira-branco.jpg",
       "affiliate_url": "https://meli.la/2JKSBL5"
-    },
-    {
-      "id": 77,
-      "name": "Escorredor De Louças Rack Aço Carbono Para Bancada Com Bandeja Porta-talheres E Bico De Escoamento",
-      "category": "casa",
-      "price": 149.9,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 149,90",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_758976-MLA118528466423_092026-F-escorredor-de-loucas-rack-aco-carbono-para-bancada-com-bandeja-porta-talheres-e-bico-de-escoamento-preto.jpg",
-      "affiliate_url": "https://meli.la/1vgEYfP"
     },
     {
       "id": 75,
