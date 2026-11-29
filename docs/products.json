@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T18:28:51.416Z",
-  "total": 59,
+  "updated_at": "2026-11-29T18:33:02.538Z",
+  "total": 58,
   "produtos": [
     {
       "id": 77,
@@ -813,20 +813,6 @@
       "economia_fmt": "R$ 154,00",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_730438-MLA86165971674_062025-F-bicicleta-aro-29-highlevel-aco-carbono-freios-disco-suspenso-21v-cor-preto-azul-rosa.jpg",
       "affiliate_url": "https://meli.la/1rMd97G"
-    },
-    {
-      "id": 53,
-      "name": "Ar-condicionado Janela 8.500 Btus Frio Branco Hisense 220v",
-      "category": "outros",
-      "price": 1999,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 1.999,00",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_931045-MLA99468092194_112025-F-ar-condicionado-janela-8500-btus-frio-branco-hisense-220v.jpg",
-      "affiliate_url": "https://meli.la/34bU8k5"
     }
   ]
 }
