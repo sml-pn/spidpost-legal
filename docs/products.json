@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T21:22:45.488Z",
-  "total": 57,
+  "updated_at": "2026-11-29T21:33:40.468Z",
+  "total": 56,
   "produtos": [
     {
       "id": 77,
@@ -785,20 +785,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_752812-MLA99510105722_112025-F-maquina-de-lavar-roupa-automatica-colormaq-12kg-cor-branco-220v.jpg",
       "affiliate_url": "https://meli.la/2MPSKyB"
-    },
-    {
-      "id": 55,
-      "name": "Bicicleta Aro 29 Gts Dexter 24 Marchas Freio A Disco Cor Grafite Com Preto Tamanho Do Quadro 21 Xl",
-      "category": "esporte",
-      "price": 765.14,
-      "original_price": 1413,
-      "desconto": 46,
-      "economia": 647.86,
-      "preco_fmt": "R$ 765,14",
-      "original_fmt": "R$ 1.413,00",
-      "economia_fmt": "R$ 647,86",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_861212-MLA99932433553_112025-F-bicicleta-aro-29-gts-dexter-24-marchas-freio-a-disco-cor-grafite-com-preto-tamanho-do-quadro-21-xl.jpg",
-      "affiliate_url": "https://meli.la/2veuxgu"
     }
   ]
 }
