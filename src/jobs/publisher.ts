@@ -16,6 +16,7 @@ import { slotAtual, getPending, setPending, clearPending, proximoBackoff, ensure
 import { uploadImageKit } from '../services/imagekit.js';
 import { renovarToken, enviarParaRascunho } from '../services/tiktok.js';
 import { reaproveitar } from './reuse.js';
+import { precoDoVideo, precoConfere } from '../lib/preco.js';
 
 const MINUTOS_ENTRE_POSTS   = Number(process.env.FORCE_MINUTOS || 40);
 const MINUTOS_APERTADO      = Number(process.env.MINUTOS_APERTADO || 60);
@@ -374,6 +375,17 @@ const slot = _stale ? 'STALE-MODE' : slotAtual();
       continue;
     }
 
+        // [PRECO] O preco gravado no video tem de bater com o preco atual do produto
+    {
+      const _rs = db.prepare(`SELECT id, reel_url FROM renders WHERE product_id = ? AND status IN ('READY', 'POSTED') AND reel_path NOT LIKE '%feed-%' ORDER BY id DESC LIMIT 2`).all(c.id) as any[];
+      const _ruim = _rs.filter((x: any) => !precoConfere(precoDoVideo(x.reel_url), c.price));
+      if (_ruim.length > 0) {
+        console.log(`  [preco] Produto ${c.id}: video com preco diferente do atual (R$ ${c.price}) - descartado, sera renderizado de novo`);
+        for (const x of _ruim) db.prepare(`UPDATE renders SET status = 'DELETED' WHERE id = ?`).run(x.id);
+        db.prepare(`UPDATE products SET status = 'PENDING', error = NULL, updated_at = datetime('now') WHERE id = ?`).run(c.id);
+        continue;
+      }
+    }
     produto = { ...c, status: 'PUBLISHING' };
     break;
   }

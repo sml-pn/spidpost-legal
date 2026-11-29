@@ -7,6 +7,7 @@ import 'dotenv/config';
 import { db } from '../lib/db.js';
 import { publicarReel, publicarStoryVideo } from '../services/instagram.js';
 import { gerarRoteiro } from '../services/gemini.js';
+import { precoDoVideo, precoConfere } from '../lib/preco.js';
 
 const PASTA = process.env.REUSO_PASTA || '/spidpost';
 const utc = (s: string) => Date.parse(String(s).replace(' ', 'T').replace(/Z$/, '') + 'Z');
@@ -86,6 +87,7 @@ export async function reaproveitar(slot: string | null): Promise<boolean> {
     if (p.removed_from_ml === 1 || ['REMOVED', 'FAILED'].includes(p.status)) continue;
     if (String(p.error || '').startsWith('produto_invalido') || !String(p.affiliate_url || '').includes('meli.la')) continue;
     if (!((agora - Date.parse(f.createdAt)) / 86400000 <= maxIdade)) continue;
+    if (!precoConfere(precoDoVideo(f.url), p.price)) continue;
     const ult = ultimo.get(p.id) ?? 0;
     if (ult && (agora - ult) / 86400000 < minDias) continue;
     cands.push({ f, p, variacao: m[2], story: storyPor.get(m[1] + m[2]) ?? null, ult, reus: reusado.get(f.name) ?? 0 });
@@ -110,7 +112,7 @@ export async function reaproveitar(slot: string | null): Promise<boolean> {
       if (msg.includes('2207077') || ++falhas >= 2) return false;
       continue;
     }
-    if (c.story && (await acessivel(c.story.url))) {
+    if (c.story && precoConfere(precoDoVideo(c.story.url), c.p.price) && (await acessivel(c.story.url))) {
       try { await publicarStoryVideo({ videoUrl: comOrig(c.story.url) }); }
       catch (e) { console.log('[reuso] story falhou:', (e as Error).message.slice(0, 150)); }
     }

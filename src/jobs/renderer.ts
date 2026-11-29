@@ -180,13 +180,13 @@ async function main() {
 
     const insertRender = db.prepare(`
       INSERT INTO renders
-        (product_id, variation, reel_path, reel_url, caption, hashtags, status, variation_angle, image_used)
-      VALUES (?, ?, ?, ?, ?, ?, 'READY', ?, ?)
+        (product_id, variation, reel_path, reel_url, caption, hashtags, status, variation_angle, image_used, price_rendered)
+      VALUES (?, ?, ?, ?, ?, ?, 'READY', ?, ?, ?)
     `);
     const angulo = ANGULOS[variacao];
-    insertRender.run(produto.id, variacao, reelPath, reelUrl, roteiro.legenda, roteiro.hashtags.join(' '), angulo, produto.thumbnail);
-    insertRender.run(produto.id, variacao, storyPath, storyUrl, roteiro.legenda, roteiro.hashtags.join(' '), angulo, produto.thumbnail);
-    insertRender.run(produto.id, variacao, feedPath, feedUrl, roteiro.legenda, roteiro.hashtags.join(' '), angulo, produto.thumbnail);
+    insertRender.run(produto.id, variacao, reelPath, reelUrl, roteiro.legenda, roteiro.hashtags.join(' '), angulo, produto.thumbnail, produto.price);
+    insertRender.run(produto.id, variacao, storyPath, storyUrl, roteiro.legenda, roteiro.hashtags.join(' '), angulo, produto.thumbnail, produto.price);
+    insertRender.run(produto.id, variacao, feedPath, feedUrl, roteiro.legenda, roteiro.hashtags.join(' '), angulo, produto.thumbnail, produto.price);
 
     db.prepare(`
       UPDATE products
