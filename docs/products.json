@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T23:01:24.224Z",
-  "total": 55,
+  "updated_at": "2026-11-29T23:33:21.959Z",
+  "total": 54,
   "produtos": [
     {
       "id": 77,
@@ -757,20 +757,6 @@
       "economia_fmt": "R$ 67,28",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_766837-MLA98259429221_112025-F-liquidificador-philco-1200w-3l-12-velocidades-preto-ph900-127v.jpg",
       "affiliate_url": "https://meli.la/2iH5Ldo"
-    },
-    {
-      "id": 57,
-      "name": "Philco Paf15c Fritadeira Air Fryer Oven 15 Litros Revestimento Redstone Porta Removível Luz Interna 10 Funções Preta Preto 127v",
-      "category": "casa",
-      "price": 492.91,
-      "original_price": 827.14,
-      "desconto": 40,
-      "economia": 334.22999999999996,
-      "preco_fmt": "R$ 492,91",
-      "original_fmt": "R$ 827,14",
-      "economia_fmt": "R$ 334,23",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_752065-MLA111373483064_052026-F-philco-paf15c-fritadeira-air-fryer-oven-15-litros-revestimento-redstone-porta-removivel-luz-interna-10-funcoes-preta-preto-127v.jpg",
-      "affiliate_url": "https://meli.la/13uRZYH"
     }
   ]
 }
