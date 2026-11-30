@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T01:01:16.770Z",
-  "total": 53,
+  "updated_at": "2026-11-30T01:32:39.328Z",
+  "total": 52,
   "produtos": [
     {
       "id": 77,
@@ -729,20 +729,6 @@
       "economia_fmt": "R$ 17,90",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_842482-MLA97781301544_112025-F-electrolux-kit-12-potes-hermeticos-de-plastico-retangulares-cinza.jpg",
       "affiliate_url": "https://meli.la/1esCrP4"
-    },
-    {
-      "id": 58,
-      "name": "Liquidificador Philco 1200w 3l 12 Velocidades Preto Ph900 127v",
-      "category": "casa",
-      "price": 197.72,
-      "original_price": 265,
-      "desconto": 25,
-      "economia": 67.28,
-      "preco_fmt": "R$ 197,72",
-      "original_fmt": "R$ 265,00",
-      "economia_fmt": "R$ 67,28",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_766837-MLA98259429221_112025-F-liquidificador-philco-1200w-3l-12-velocidades-preto-ph900-127v.jpg",
-      "affiliate_url": "https://meli.la/2iH5Ldo"
     }
   ]
 }
