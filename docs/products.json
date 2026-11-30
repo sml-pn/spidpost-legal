@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-11-30T10:31:36.657Z",
+  "updated_at": "2026-11-30T11:02:50.430Z",
   "total": 51,
   "produtos": [
+    {
+      "id": 72,
+      "name": "Kit 10 Travas Geladeira Gaveta Reparador Porta Segurança Infantil Contra Bebes Adesivo Resistente Boa Dica Branco",
+      "category": "outros",
+      "price": 29.99,
+      "original_price": null,
+      "desconto": 0,
+      "economia": 0,
+      "preco_fmt": "R$ 29,99",
+      "original_fmt": null,
+      "economia_fmt": null,
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_678247-MLA115042718352_082026-F-kit-10-travas-geladeira-gaveta-reparador-porta-seguranca-infantil-contra-bebes-adesivo-resistente-boa-dica-branco.jpg",
+      "affiliate_url": "https://meli.la/2rWkfxg"
+    },
     {
       "id": 71,
       "name": "Portão Segurança Preto Para Pet Cachorro Crianca Bebe Ajustavel De 68 A 83cm Sem Furo Grade Aramado 69cm De Altura Açomix",
@@ -631,20 +645,6 @@
       "economia_fmt": "R$ 26,00",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_821639-MLA96141415135_102025-F-kit-2-cmera-seguranca-ip-app-icsee-lente-dupla-cor-preto.jpg",
       "affiliate_url": "https://meli.la/14uqe1q"
-    },
-    {
-      "id": 72,
-      "name": "Kit 10 Travas Geladeira Gaveta Reparador Porta Segurança Infantil Contra Bebes Adesivo Resistente Boa Dica Branco",
-      "category": "outros",
-      "price": 29.99,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 29,99",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_678247-MLA115042718352_082026-F-kit-10-travas-geladeira-gaveta-reparador-porta-seguranca-infantil-contra-bebes-adesivo-resistente-boa-dica-branco.jpg",
-      "affiliate_url": "https://meli.la/2rWkfxg"
     },
     {
       "id": 63,
