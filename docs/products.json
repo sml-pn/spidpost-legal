@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T14:31:23.473Z",
-  "total": 51,
+  "updated_at": "2026-11-30T15:03:10.850Z",
+  "total": 50,
   "produtos": [
     {
       "id": 72,
@@ -15,20 +15,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_678247-MLA115042718352_082026-F-kit-10-travas-geladeira-gaveta-reparador-porta-seguranca-infantil-contra-bebes-adesivo-resistente-boa-dica-branco.jpg",
       "affiliate_url": "https://meli.la/2rWkfxg"
-    },
-    {
-      "id": 71,
-      "name": "Portão Segurança Preto Para Pet Cachorro Crianca Bebe Ajustavel De 68 A 83cm Sem Furo Grade Aramado 69cm De Altura Açomix",
-      "category": "outros",
-      "price": 99.99,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 99,99",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_867223-MLA118791446713_102026-F-porto-seguranca-preto-para-pet-cachorro-crianca-bebe-ajustavel-de-68-a-83cm-sem-furo-grade-aramado-69cm-de-altura-acomix.jpg",
-      "affiliate_url": "https://meli.la/1zrLWgm"
     },
     {
       "id": 77,
