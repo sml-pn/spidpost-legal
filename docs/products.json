@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T00:01:40.840Z",
-  "total": 54,
+  "updated_at": "2026-11-30T00:32:27.405Z",
+  "total": 53,
   "produtos": [
     {
       "id": 77,
@@ -729,20 +729,6 @@
       "economia_fmt": "R$ 17,90",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_842482-MLA97781301544_112025-F-electrolux-kit-12-potes-hermeticos-de-plastico-retangulares-cinza.jpg",
       "affiliate_url": "https://meli.la/1esCrP4"
-    },
-    {
-      "id": 62,
-      "name": "Suporte Celular Retrovisor Carro 360° Universal Anti Queda Preto",
-      "category": "eletronicos",
-      "price": 26.3,
-      "original_price": 29.99,
-      "desconto": 12,
-      "economia": 3.6899999999999977,
-      "preco_fmt": "R$ 26,30",
-      "original_fmt": "R$ 29,99",
-      "economia_fmt": "R$ 3,69",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_625808-MLB116206856437_082026-F-suporte-celular-retrovisor-carro-360-universal-anti-queda-preto.jpg",
-      "affiliate_url": "https://meli.la/1tqUUVV"
     },
     {
       "id": 58,
