@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-11-30T02:01:32.499Z",
+  "updated_at": "2026-11-30T02:32:33.038Z",
   "total": 52,
   "produtos": [
+    {
+      "id": 71,
+      "name": "Portão Segurança Preto Para Pet Cachorro Crianca Bebe Ajustavel De 68 A 83cm Sem Furo Grade Aramado 69cm De Altura Açomix",
+      "category": "outros",
+      "price": 99.99,
+      "original_price": null,
+      "desconto": 0,
+      "economia": 0,
+      "preco_fmt": "R$ 99,99",
+      "original_fmt": null,
+      "economia_fmt": null,
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_867223-MLA118791446713_102026-F-porto-seguranca-preto-para-pet-cachorro-crianca-bebe-ajustavel-de-68-a-83cm-sem-furo-grade-aramado-69cm-de-altura-acomix.jpg",
+      "affiliate_url": "https://meli.la/1zrLWgm"
+    },
     {
       "id": 77,
       "name": "Escorredor De Louças Rack Aço Carbono Para Bancada Com Bandeja Porta-talheres E Bico De Escoamento",
@@ -645,20 +659,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_664063-MLA95676694362_102025-F-cmera-de-seguranca-ip-wifi-jl-protec-ipsky2-lente-dupla-6mp-preto.jpg",
       "affiliate_url": "https://meli.la/33QeY4S"
-    },
-    {
-      "id": 71,
-      "name": "Portão Segurança Preto Para Pet Cachorro Crianca Bebe Ajustavel De 68 A 83cm Sem Furo Grade Aramado 69cm De Altura Açomix",
-      "category": "outros",
-      "price": 99.99,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 99,99",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_867223-MLA118791446713_102026-F-porto-seguranca-preto-para-pet-cachorro-crianca-bebe-ajustavel-de-68-a-83cm-sem-furo-grade-aramado-69cm-de-altura-acomix.jpg",
-      "affiliate_url": "https://meli.la/1zrLWgm"
     },
     {
       "id": 61,
