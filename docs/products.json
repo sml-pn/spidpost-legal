@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T12:01:46.316Z",
-  "total": 48,
+  "updated_at": "2026-12-01T12:33:36.458Z",
+  "total": 47,
   "produtos": [
     {
       "id": 72,
@@ -659,20 +659,6 @@
       "economia_fmt": "R$ 26,00",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_821639-MLA96141415135_102025-F-kit-2-cmera-seguranca-ip-app-icsee-lente-dupla-cor-preto.jpg",
       "affiliate_url": "https://meli.la/14uqe1q"
-    },
-    {
-      "id": 63,
-      "name": "Câmera De Segurança Ip Wifi Jl Protec Ipsky2 Lente Dupla 6mp Preto",
-      "category": "casa",
-      "price": 180,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 180,00",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_664063-MLA95676694362_102025-F-cmera-de-seguranca-ip-wifi-jl-protec-ipsky2-lente-dupla-6mp-preto.jpg",
-      "affiliate_url": "https://meli.la/33QeY4S"
     }
   ]
 }
