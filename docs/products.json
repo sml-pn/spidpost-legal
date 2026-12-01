@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T11:01:25.990Z",
-  "total": 49,
+  "updated_at": "2026-12-01T11:33:11.897Z",
+  "total": 48,
   "produtos": [
     {
       "id": 72,
@@ -673,20 +673,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_664063-MLA95676694362_102025-F-cmera-de-seguranca-ip-wifi-jl-protec-ipsky2-lente-dupla-6mp-preto.jpg",
       "affiliate_url": "https://meli.la/33QeY4S"
-    },
-    {
-      "id": 66,
-      "name": "Corda Pular Profissional Speed Rope Crossfit Rolamento Rosa Com Caixa",
-      "category": "esporte",
-      "price": 69.8,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 69,80",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_894207-MLB117439648205_092026-F-corda-pular-profissional-speed-rope-crossfit-rolamento-rosa-com-caixa.jpg",
-      "affiliate_url": "https://meli.la/2VmyV3m"
     }
   ]
 }
