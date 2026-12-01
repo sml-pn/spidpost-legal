@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T00:51:14.121Z",
-  "total": 52,
+  "updated_at": "2026-12-01T01:02:58.869Z",
+  "total": 51,
   "produtos": [
     {
       "id": 72,
@@ -701,20 +701,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_894207-MLB117439648205_092026-F-corda-pular-profissional-speed-rope-crossfit-rolamento-rosa-com-caixa.jpg",
       "affiliate_url": "https://meli.la/2VmyV3m"
-    },
-    {
-      "id": 60,
-      "name": "Jogo De Panelas Antiaderente 10 Peças Prime Alumínio Teflon",
-      "category": "casa",
-      "price": 194.11,
-      "original_price": 269.9,
-      "desconto": 28,
-      "economia": 75.78999999999996,
-      "preco_fmt": "R$ 194,11",
-      "original_fmt": "R$ 269,90",
-      "economia_fmt": "R$ 75,79",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_883736-MLB116218267388_092026-F-jogo-de-panelas-antiaderente-10-pecas-prime-aluminio-teflon.jpg",
-      "affiliate_url": "https://meli.la/1Xdnkit"
     },
     {
       "id": 65,
