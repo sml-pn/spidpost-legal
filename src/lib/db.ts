@@ -108,6 +108,7 @@ db.exec(`
 // ──────────────────────────────────────────────────────────────────────
 
 try { db.exec('ALTER TABLE renders ADD COLUMN price_rendered REAL'); } catch { /* coluna ja existe */ }
+try { db.exec('ALTER TABLE products ADD COLUMN price_checked_at TEXT'); } catch { /* coluna ja existe */ }
 export type Variacao = 'A' | 'B' | 'C';
 
 export type ProductStatus =

@@ -125,15 +125,15 @@ for (const bm of bookmarks) {
       if (existe) {
         // [FIX] Atualizar preco se nao foi atualizado nas ultimas 24h
         const precisaAtualizar = db.prepare(
-          "SELECT 1 FROM products WHERE id = ? AND (updated_at IS NULL OR updated_at < datetime('now', '-1 day'))"
+          "SELECT 1 FROM products WHERE id = ? AND (price_checked_at IS NULL OR datetime(price_checked_at) < datetime('now', '-1 day'))"
         ).get(existe.id);
         
         if (precisaAtualizar) {
           try {
             const item = await getItem(bm.item_id);
-            if (item) {
+            if (item && item.price > 0 && !/Por seguran|complete esta etapa/.test(item.title || '')) {
               db.prepare(
-                "UPDATE products SET price = ?, original_price = ?, updated_at = datetime('now') WHERE id = ?"
+                "UPDATE products SET price = ?, original_price = ?, price_checked_at = datetime('now'), updated_at = datetime('now') WHERE id = ?"
               ).run(item.price, item.original_price, existe.id);
               
               const desc = item.original_price && item.original_price > item.price
@@ -146,6 +146,7 @@ for (const bm of bookmarks) {
           }
         }
         ignorados++;
+        if (precisaAtualizar) await new Promise((r) => setTimeout(r, 1500 + Math.floor(Math.random() * 1500)));
         continue;
       }
 
