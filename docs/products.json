@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T10:01:26.616Z",
-  "total": 50,
+  "updated_at": "2026-12-01T10:33:33.150Z",
+  "total": 49,
   "produtos": [
     {
       "id": 72,
@@ -673,20 +673,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_664063-MLA95676694362_102025-F-cmera-de-seguranca-ip-wifi-jl-protec-ipsky2-lente-dupla-6mp-preto.jpg",
       "affiliate_url": "https://meli.la/33QeY4S"
-    },
-    {
-      "id": 61,
-      "name": "Jogo Panelas Inox 19 Peças Genebra Completo C/ Utensílios Prateado",
-      "category": "casa",
-      "price": 259.19,
-      "original_price": 599.99,
-      "desconto": 57,
-      "economia": 340.8,
-      "preco_fmt": "R$ 259,19",
-      "original_fmt": "R$ 599,99",
-      "economia_fmt": "R$ 340,80",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_916384-MLB113350909384_072026-F-jogo-panelas-inox-19-pecas-genebra-completo-c-utensilios-prateado.jpg",
-      "affiliate_url": "https://meli.la/1ERTFgo"
     },
     {
       "id": 66,
