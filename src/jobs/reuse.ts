@@ -78,6 +78,8 @@ export async function reaproveitar(slot: string | null): Promise<boolean> {
   const lastCat = (db.prepare(`SELECT category FROM posts_log ORDER BY id DESC LIMIT 1`).get() as any)?.category ?? null;
 
   const agora = Date.now();
+  const _nm = (u: string) => String(u || '').split('?')[0].split('/').pop() || '';
+  const frescos = new Set<string>((db.prepare(`SELECT reel_url FROM renders WHERE status = 'READY' AND posted_at IS NULL AND reel_url IS NOT NULL`).all() as any[]).map((r) => _nm(r.reel_url)));
   const cands: any[] = [];
   for (const f of reels) {
     const m = /^reel-(\d+)-([ABC])_/.exec(f.name || '');
@@ -88,6 +90,7 @@ export async function reaproveitar(slot: string | null): Promise<boolean> {
     if (String(p.error || '').startsWith('produto_invalido') || !String(p.affiliate_url || '').includes('meli.la')) continue;
     if (!((agora - Date.parse(f.createdAt)) / 86400000 <= maxIdade)) continue;
     if (!precoConfere(precoDoVideo(f.url), p.price)) continue;
+    if (frescos.has(f.name)) continue;
     const ult = ultimo.get(p.id) ?? 0;
     if (ult && (agora - ult) / 86400000 < minDias) continue;
     cands.push({ f, p, variacao: m[2], story: storyPor.get(m[1] + m[2]) ?? null, ult, reus: reusado.get(f.name) ?? 0 });
