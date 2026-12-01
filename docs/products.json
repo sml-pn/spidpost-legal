@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T09:01:33.602Z",
-  "total": 51,
+  "updated_at": "2026-12-01T09:32:40.099Z",
+  "total": 50,
   "produtos": [
     {
       "id": 72,
@@ -701,20 +701,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_894207-MLB117439648205_092026-F-corda-pular-profissional-speed-rope-crossfit-rolamento-rosa-com-caixa.jpg",
       "affiliate_url": "https://meli.la/2VmyV3m"
-    },
-    {
-      "id": 65,
-      "name": "Corda De Pular Pvc 2,90mt Ajustável Academia Crossfit Preto/amarelo",
-      "category": "esporte",
-      "price": 23.9,
-      "original_price": 49.9,
-      "desconto": 52,
-      "economia": 26,
-      "preco_fmt": "R$ 23,90",
-      "original_fmt": "R$ 49,90",
-      "economia_fmt": "R$ 26,00",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_607808-MLB115612846955_082026-F-corda-de-pular-pvc-290mt-ajustavel-academia-crossfit-pretoamarelo.jpg",
-      "affiliate_url": "https://meli.la/1x4m4pU"
     }
   ]
 }
