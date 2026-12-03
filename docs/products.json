@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-03T10:01:25.964Z",
+  "updated_at": "2026-12-03T10:32:49.454Z",
   "total": 46,
   "produtos": [
+    {
+      "id": 74,
+      "name": "Cortina Rolo Blackout De Medida 1,50x1,50 Escurecer Quarto Cor Branco",
+      "category": "casa",
+      "price": 126,
+      "original_price": null,
+      "desconto": 0,
+      "economia": 0,
+      "preco_fmt": "R$ 126,00",
+      "original_fmt": null,
+      "economia_fmt": null,
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_618787-MLA105096598657_012026-F-cortina-rolo-blackout-de-medida-150x150-escurecer-quarto-cor-branco.jpg",
+      "affiliate_url": "https://meli.la/2xsKLqP"
+    },
     {
       "id": 73,
       "name": "Quadro Decorativo Abstrato Geométrico Ecom Quadros Carvalho Infinite",
@@ -617,20 +631,6 @@
       "economia_fmt": "R$ 101,60",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_757558-MLA117896271589_092026-F-guarda-sol-praia-grande-gigante-240m-proteco-uv-corta-vento-respiravel-altura-ajustavel-vero-piscina-camping-pesca-cor-azul-lisa.jpg",
       "affiliate_url": "https://meli.la/29XVYms"
-    },
-    {
-      "id": 74,
-      "name": "Cortina Rolo Blackout De Medida 1,50x1,50 Escurecer Quarto Cor Branco",
-      "category": "casa",
-      "price": 126,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 126,00",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_618787-MLA105096598657_012026-F-cortina-rolo-blackout-de-medida-150x150-escurecer-quarto-cor-branco.jpg",
-      "affiliate_url": "https://meli.la/2xsKLqP"
     },
     {
       "id": 76,
