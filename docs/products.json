@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-03T16:01:35.373Z",
+  "updated_at": "2026-12-03T16:33:32.029Z",
   "total": 46,
   "produtos": [
+    {
+      "id": 82,
+      "name": "Kit 7 Organizadores Para Cozinha Armário Prateleira Aramado Cor Branco",
+      "category": "casa",
+      "price": 99.9,
+      "original_price": 135.41,
+      "desconto": 26,
+      "economia": 35.50999999999999,
+      "preco_fmt": "R$ 99,90",
+      "original_fmt": "R$ 135,41",
+      "economia_fmt": "R$ 35,51",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_850279-MLA115541072356_082026-F-kit-7-organizadores-para-cozinha-armario-prateleira-aramado-cor-branco.jpg",
+      "affiliate_url": "https://meli.la/34mgBUU"
+    },
     {
       "id": 81,
       "name": "Organizador De Armário De Cozinha Kit Com 5 Organizadores",
@@ -603,20 +617,6 @@
       "economia_fmt": "R$ 103,87",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_868675-MLB116214079508_092026-F-escorredor-inox-organizador-loucas-2andares-para-pia-cozinha-preto.jpg",
       "affiliate_url": "https://meli.la/1LrmYvy"
-    },
-    {
-      "id": 82,
-      "name": "Kit 7 Organizadores Para Cozinha Armário Prateleira Aramado Cor Branco",
-      "category": "casa",
-      "price": 99.9,
-      "original_price": 135.41,
-      "desconto": 26,
-      "economia": 35.50999999999999,
-      "preco_fmt": "R$ 99,90",
-      "original_fmt": "R$ 135,41",
-      "economia_fmt": "R$ 35,51",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_850279-MLA115541072356_082026-F-kit-7-organizadores-para-cozinha-armario-prateleira-aramado-cor-branco.jpg",
-      "affiliate_url": "https://meli.la/34mgBUU"
     },
     {
       "id": 90,
