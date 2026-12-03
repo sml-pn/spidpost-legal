@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-03T14:31:31.074Z",
+  "updated_at": "2026-12-03T15:03:38.187Z",
   "total": 46,
   "produtos": [
+    {
+      "id": 81,
+      "name": "Organizador De Armário De Cozinha Kit Com 5 Organizadores",
+      "category": "casa",
+      "price": 78.99,
+      "original_price": 135.01,
+      "desconto": 41,
+      "economia": 56.019999999999996,
+      "preco_fmt": "R$ 78,99",
+      "original_fmt": "R$ 135,01",
+      "economia_fmt": "R$ 56,02",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_637297-MLA111587088063_052026-F-organizador-de-armario-de-cozinha-kit-com-5-organizadores-branco.jpg",
+      "affiliate_url": "https://meli.la/1yPQ5Tx"
+    },
     {
       "id": 79,
       "name": "Kit 2 Porta Pratos Vertical Suporte Organizador Armário Aço",
@@ -603,20 +617,6 @@
       "economia_fmt": "R$ 35,51",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_850279-MLA115541072356_082026-F-kit-7-organizadores-para-cozinha-armario-prateleira-aramado-cor-branco.jpg",
       "affiliate_url": "https://meli.la/34mgBUU"
-    },
-    {
-      "id": 81,
-      "name": "Organizador De Armário De Cozinha Kit Com 5 Organizadores",
-      "category": "casa",
-      "price": 78.99,
-      "original_price": 135.01,
-      "desconto": 41,
-      "economia": 56.019999999999996,
-      "preco_fmt": "R$ 78,99",
-      "original_fmt": "R$ 135,01",
-      "economia_fmt": "R$ 56,02",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_637297-MLA111587088063_052026-F-organizador-de-armario-de-cozinha-kit-com-5-organizadores-branco.jpg",
-      "affiliate_url": "https://meli.la/1yPQ5Tx"
     },
     {
       "id": 90,
