@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-03T22:31:24.374Z",
+  "updated_at": "2026-12-03T23:02:51.236Z",
   "total": 46,
   "produtos": [
+    {
+      "id": 87,
+      "name": "Varal Dobravel De Parede Ate 4 Metros 100% Aluminio Ate 80kg Alumínio/branco",
+      "category": "casa",
+      "price": 74.9,
+      "original_price": 196.23,
+      "desconto": 62,
+      "economia": 121.32999999999998,
+      "preco_fmt": "R$ 74,90",
+      "original_fmt": "R$ 196,23",
+      "economia_fmt": "R$ 121,33",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_761073-MLB116411233950_092026-F-varal-dobravel-de-parede-ate-4-metros-100-aluminio-ate-80kg-aluminiobranco.jpg",
+      "affiliate_url": "https://meli.la/2vdQrzn"
+    },
     {
       "id": 86,
       "name": "Varal De Chão Giratório Em Alumínio Reforçado 11 Cordas",
@@ -603,20 +617,6 @@
       "economia_fmt": "R$ 36,09",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_814501-MLB105005584901_012026-F-kit-10-boia-flutuador-espaguete-macarro-piscina-nataco.jpg",
       "affiliate_url": "https://meli.la/2pgQrWX"
-    },
-    {
-      "id": 87,
-      "name": "Varal Dobravel De Parede Ate 4 Metros 100% Aluminio Ate 80kg Alumínio/branco",
-      "category": "casa",
-      "price": 74.9,
-      "original_price": 196.23,
-      "desconto": 62,
-      "economia": 121.32999999999998,
-      "preco_fmt": "R$ 74,90",
-      "original_fmt": "R$ 196,23",
-      "economia_fmt": "R$ 121,33",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_761073-MLB116411233950_092026-F-varal-dobravel-de-parede-ate-4-metros-100-aluminio-ate-80kg-aluminiobranco.jpg",
-      "affiliate_url": "https://meli.la/2vdQrzn"
     },
     {
       "id": 90,
