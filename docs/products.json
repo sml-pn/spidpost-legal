@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T11:01:23.875Z",
-  "total": 42,
+  "updated_at": "2026-12-04T11:32:47.075Z",
+  "total": 41,
   "produtos": [
     {
       "id": 88,
@@ -113,20 +113,6 @@
       "economia_fmt": "R$ 56,02",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_637297-MLA111587088063_052026-F-organizador-de-armario-de-cozinha-kit-com-5-organizadores-branco.jpg",
       "affiliate_url": "https://meli.la/1yPQ5Tx"
-    },
-    {
-      "id": 79,
-      "name": "Kit 2 Porta Pratos Vertical Suporte Organizador Armário Aço",
-      "category": "casa",
-      "price": 40,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 40,00",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_772643-MLB117528229235_092026-F-kit-2-porta-pratos-vertical-suporte-organizador-armario-aco-preto.jpg",
-      "affiliate_url": "https://meli.la/1cAhNHN"
     },
     {
       "id": 72,
