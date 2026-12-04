@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T09:01:35.803Z",
-  "total": 44,
+  "updated_at": "2026-12-04T09:32:24.879Z",
+  "total": 43,
   "produtos": [
     {
       "id": 88,
@@ -141,20 +141,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_850654-MLB114296752989_072026-F-suporte-organizador-8-xicaras-suspenso-armario-prateleira-branco.jpg",
       "affiliate_url": "https://meli.la/2JKSBL5"
-    },
-    {
-      "id": 75,
-      "name": "Escorredor De Louças 65cm Preto Suspenso Organizador De Pia Cozinha Para Pratos Copos Tigelas 2 Esponjas 1 Par De Luvas",
-      "category": "casa",
-      "price": 142.2,
-      "original_price": 239,
-      "desconto": 41,
-      "economia": 96.80000000000001,
-      "preco_fmt": "R$ 142,20",
-      "original_fmt": "R$ 239,00",
-      "economia_fmt": "R$ 96,80",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_744290-MLA118438995485_092026-F-escorredor-de-loucas-65cm-preto-suspenso-organizador-de-pia-cozinha-para-pratos-copos-tigelas-2-esponjas-1-par-de-luvas.webp",
-      "affiliate_url": "https://meli.la/1zjDSwc"
     },
     {
       "id": 72,
