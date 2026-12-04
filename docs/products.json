@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T16:31:32.008Z",
-  "total": 37,
+  "updated_at": "2026-12-04T17:03:27.111Z",
+  "total": 36,
   "produtos": [
     {
       "id": 88,
@@ -43,20 +43,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_616142-MLB117844811084_102026-F-varal-de-cho-giratorio-em-aluminio-reforcado-11-cordas-prateado.jpg",
       "affiliate_url": "https://meli.la/172bY99"
-    },
-    {
-      "id": 85,
-      "name": "Organizador Retrátil Multifuncional Para Pia De Cozinha",
-      "category": "casa",
-      "price": 124,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 124,00",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_857798-MLB119058871605_102026-F-organizador-retratil-multifuncional-para-pia-de-cozinha.jpg",
-      "affiliate_url": "https://meli.la/1bfNc8V"
     },
     {
       "id": 72,
