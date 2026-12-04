@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T00:31:28.126Z",
-  "total": 46,
+  "updated_at": "2026-12-04T01:03:10.024Z",
+  "total": 45,
   "produtos": [
     {
       "id": 88,
@@ -169,20 +169,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_618787-MLA105096598657_012026-F-cortina-rolo-blackout-de-medida-150x150-escurecer-quarto-cor-branco.jpg",
       "affiliate_url": "https://meli.la/2xsKLqP"
-    },
-    {
-      "id": 73,
-      "name": "Quadro Decorativo Abstrato Geométrico Ecom Quadros Carvalho Infinite",
-      "category": "casa",
-      "price": 59.9,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 59,90",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_612709-MLB117049020210_102026-F-quadro-decorativo-abstrato-geometrico-ecom-quadros-carvalho-infinite.jpg",
-      "affiliate_url": "https://meli.la/2HhKN17"
     },
     {
       "id": 72,
