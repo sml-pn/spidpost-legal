@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T17:31:30.390Z",
-  "total": 36,
+  "updated_at": "2026-12-04T18:03:05.820Z",
+  "total": 35,
   "produtos": [
     {
       "id": 88,
@@ -29,20 +29,6 @@
       "economia_fmt": "R$ 121,33",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_761073-MLB116411233950_092026-F-varal-dobravel-de-parede-ate-4-metros-100-aluminio-ate-80kg-aluminiobranco.jpg",
       "affiliate_url": "https://meli.la/2vdQrzn"
-    },
-    {
-      "id": 86,
-      "name": "Varal De Chão Giratório Em Alumínio Reforçado 11 Cordas",
-      "category": "casa",
-      "price": 199.9,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 199,90",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_616142-MLB117844811084_102026-F-varal-de-cho-giratorio-em-aluminio-reforcado-11-cordas-prateado.jpg",
-      "affiliate_url": "https://meli.la/172bY99"
     },
     {
       "id": 72,
