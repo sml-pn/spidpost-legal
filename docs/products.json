@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-03T23:31:33.043Z",
+  "updated_at": "2026-12-04T00:03:13.630Z",
   "total": 46,
   "produtos": [
+    {
+      "id": 88,
+      "name": "Varal De Secar Roupa Alumínio Resistente Abas Mor 1,43m",
+      "category": "casa",
+      "price": 168.38,
+      "original_price": null,
+      "desconto": 0,
+      "economia": 0,
+      "preco_fmt": "R$ 168,38",
+      "original_fmt": null,
+      "economia_fmt": null,
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_714448-MLB49621601978_042022-F-varal-de-secar-roupa-aluminio-resistente-abas-mor-143m-cinza.jpg",
+      "affiliate_url": "https://meli.la/2W2XyNu"
+    },
     {
       "id": 87,
       "name": "Varal Dobravel De Parede Ate 4 Metros 100% Aluminio Ate 80kg Alumínio/branco",
@@ -589,20 +603,6 @@
       "economia_fmt": "R$ 15,26",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_799978-MLB118315267279_092026-F-colete-salva-vidas-infantil-20-30-40-kg-joga-cores-flutuaco.jpg",
       "affiliate_url": "https://meli.la/2qkyCmV"
-    },
-    {
-      "id": 88,
-      "name": "Varal De Secar Roupa Alumínio Resistente Abas Mor 1,43m",
-      "category": "casa",
-      "price": 168.38,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 168,38",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_714448-MLB49621601978_042022-F-varal-de-secar-roupa-aluminio-resistente-abas-mor-143m-cinza.jpg",
-      "affiliate_url": "https://meli.la/2W2XyNu"
     },
     {
       "id": 91,
