@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04T01:31:27.965Z",
-  "total": 45,
+  "updated_at": "2026-12-04T02:04:41.307Z",
+  "total": 44,
   "produtos": [
     {
       "id": 88,
@@ -155,20 +155,6 @@
       "economia_fmt": "R$ 96,80",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_744290-MLA118438995485_092026-F-escorredor-de-loucas-65cm-preto-suspenso-organizador-de-pia-cozinha-para-pratos-copos-tigelas-2-esponjas-1-par-de-luvas.webp",
       "affiliate_url": "https://meli.la/1zjDSwc"
-    },
-    {
-      "id": 74,
-      "name": "Cortina Rolo Blackout De Medida 1,50x1,50 Escurecer Quarto Cor Branco",
-      "category": "casa",
-      "price": 126,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 126,00",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_618787-MLA105096598657_012026-F-cortina-rolo-blackout-de-medida-150x150-escurecer-quarto-cor-branco.jpg",
-      "affiliate_url": "https://meli.la/2xsKLqP"
     },
     {
       "id": 72,
