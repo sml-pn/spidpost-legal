@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-05T19:14:57.861Z",
+  "updated_at": "2026-12-05T19:32:56.015Z",
   "total": 47,
   "produtos": [
+    {
+      "id": 90,
+      "name": "Guarda Sol Praia Grande Gigante 2,40m Proteção UV Corta Vento Respirável Altura Ajustável Verão Piscina Camping Pesca Cor Azul",
+      "category": "outros",
+      "price": 98.3,
+      "original_price": 199.9,
+      "desconto": 51,
+      "economia": 101.60000000000001,
+      "preco_fmt": "R$ 98,30",
+      "original_fmt": "R$ 199,90",
+      "economia_fmt": "R$ 101,60",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_757558-MLA117896271589_092026-F-guarda-sol-praia-grande-gigante-240m-proteco-uv-corta-vento-respiravel-altura-ajustavel-vero-piscina-camping-pesca-cor-azul-lisa.jpg",
+      "affiliate_url": "https://meli.la/29XVYms"
+    },
     {
       "id": 72,
       "name": "Kit 10 Travas Geladeira Gaveta Reparador Porta Segurança Infantil Contra Bebes Adesivo Resistente Boa Dica Branco",
@@ -589,20 +603,6 @@
       "economia_fmt": "R$ 81,00",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_744290-MLA118438995485_092026-F-escorredor-de-loucas-65cm-preto-suspenso-organizador-de-pia-cozinha-para-pratos-copos-tigelas-2-esponjas-1-par-de-luvas.webp",
       "affiliate_url": "https://meli.la/1zjDSwc"
-    },
-    {
-      "id": 90,
-      "name": "Guarda Sol Praia Grande Gigante 2,40m Proteção UV Corta Vento Respirável Altura Ajustável Verão Piscina Camping Pesca Cor Azul",
-      "category": "outros",
-      "price": 98.3,
-      "original_price": 199.9,
-      "desconto": 51,
-      "economia": 101.60000000000001,
-      "preco_fmt": "R$ 98,30",
-      "original_fmt": "R$ 199,90",
-      "economia_fmt": "R$ 101,60",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_757558-MLA117896271589_092026-F-guarda-sol-praia-grande-gigante-240m-proteco-uv-corta-vento-respiravel-altura-ajustavel-vero-piscina-camping-pesca-cor-azul-lisa.jpg",
-      "affiliate_url": "https://meli.la/29XVYms"
     },
     {
       "id": 74,
