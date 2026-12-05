@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T20:01:27.626Z",
-  "total": 47,
+  "updated_at": "2026-12-05T20:32:43.619Z",
+  "total": 46,
   "produtos": [
     {
       "id": 90,
@@ -645,20 +645,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_612709-MLB117049020210_102026-F-quadro-decorativo-abstrato-geometrico-ecom-quadros-carvalho-infinite.jpg",
       "affiliate_url": "https://meli.la/2HhKN17"
-    },
-    {
-      "id": 64,
-      "name": "Kit 2 Câmera Segurança Ip App Icsee Lente Dupla Cor Preto",
-      "category": "casa",
-      "price": 298.99,
-      "original_price": 324.99,
-      "desconto": 8,
-      "economia": 26,
-      "preco_fmt": "R$ 298,99",
-      "original_fmt": "R$ 324,99",
-      "economia_fmt": "R$ 26,00",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_821639-MLA96141415135_102025-F-kit-2-cmera-seguranca-ip-app-icsee-lente-dupla-cor-preto.jpg",
-      "affiliate_url": "https://meli.la/14uqe1q"
     }
   ]
 }
