@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-06T14:31:12.517Z",
+  "updated_at": "2026-12-06T15:03:27.258Z",
   "total": 44,
   "produtos": [
+    {
+      "id": 83,
+      "name": "Escorredor Inox Organizador Louças 2andares Para Pia Cozinha",
+      "category": "casa",
+      "price": 85.13,
+      "original_price": 189,
+      "desconto": 55,
+      "economia": 103.87,
+      "preco_fmt": "R$ 85,13",
+      "original_fmt": "R$ 189,00",
+      "economia_fmt": "R$ 103,87",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_868675-MLB116214079508_092026-F-escorredor-inox-organizador-loucas-2andares-para-pia-cozinha-preto.jpg",
+      "affiliate_url": "https://meli.la/1LrmYvy"
+    },
     {
       "id": 81,
       "name": "Organizador De Armário De Cozinha Kit Com 5 Organizadores",
@@ -547,20 +561,6 @@
       "economia_fmt": "R$ 71,00",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_994211-MLA114109946770_082026-F-escorredor-de-louca-inox-2-andares-preto-para-16-pratos-com-bandeja-e-bico-giratorio-360.jpg",
       "affiliate_url": "https://meli.la/23qeaS9"
-    },
-    {
-      "id": 83,
-      "name": "Escorredor Inox Organizador Louças 2andares Para Pia Cozinha",
-      "category": "casa",
-      "price": 85.13,
-      "original_price": 189,
-      "desconto": 55,
-      "economia": 103.87,
-      "preco_fmt": "R$ 85,13",
-      "original_fmt": "R$ 189,00",
-      "economia_fmt": "R$ 103,87",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_868675-MLB116214079508_092026-F-escorredor-inox-organizador-loucas-2andares-para-pia-cozinha-preto.jpg",
-      "affiliate_url": "https://meli.la/1LrmYvy"
     },
     {
       "id": 82,
