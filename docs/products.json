@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-06T09:01:10.698Z",
+  "updated_at": "2026-12-06T09:32:39.089Z",
   "total": 46,
   "produtos": [
+    {
+      "id": 78,
+      "name": "Suporte Organizador 8 Xícaras Suspenso Armário Prateleira",
+      "category": "casa",
+      "price": 20.15,
+      "original_price": null,
+      "desconto": 0,
+      "economia": 0,
+      "preco_fmt": "R$ 20,15",
+      "original_fmt": null,
+      "economia_fmt": null,
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_850654-MLB114296752989_072026-F-suporte-organizador-8-xicaras-suspenso-armario-prateleira-branco.jpg",
+      "affiliate_url": "https://meli.la/2JKSBL5"
+    },
     {
       "id": 93,
       "name": "Colchão Inflável Com Apoio De Braço Poltrona Fashion Bestway Cor Azul",
@@ -603,20 +617,6 @@
       "economia_fmt": "R$ 2,00",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_772643-MLB117528229235_092026-F-kit-2-porta-pratos-vertical-suporte-organizador-armario-aco-preto.jpg",
       "affiliate_url": "https://meli.la/1cAhNHN"
-    },
-    {
-      "id": 78,
-      "name": "Suporte Organizador 8 Xícaras Suspenso Armário Prateleira",
-      "category": "casa",
-      "price": 20.15,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 20,15",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_850654-MLB114296752989_072026-F-suporte-organizador-8-xicaras-suspenso-armario-prateleira-branco.jpg",
-      "affiliate_url": "https://meli.la/2JKSBL5"
     },
     {
       "id": 75,
