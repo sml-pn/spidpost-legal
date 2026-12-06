@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-05T23:31:24.705Z",
+  "updated_at": "2026-12-06T00:03:27.969Z",
   "total": 46,
   "produtos": [
+    {
+      "id": 92,
+      "name": "Colete Salva Vidas Infantil 20-30-40 Kg Jogá Cores Flutuação",
+      "category": "esporte",
+      "price": 99.9,
+      "original_price": 109,
+      "desconto": 8,
+      "economia": 9.099999999999994,
+      "preco_fmt": "R$ 99,90",
+      "original_fmt": "R$ 109,00",
+      "economia_fmt": "R$ 9,10",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_799978-MLB118315267279_092026-F-colete-salva-vidas-infantil-20-30-40-kg-joga-cores-flutuaco.jpg",
+      "affiliate_url": "https://meli.la/2qkyCmV"
+    },
     {
       "id": 73,
       "name": "Quadro Decorativo Abstrato Geométrico Ecom Quadros Carvalho Infinite",
@@ -449,20 +463,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_852629-MLA110973749988_052026-F-cadeira-alta-aluminio-praia-lazer-descanco-110kg-azul-azul-marinho.jpg",
       "affiliate_url": "https://meli.la/2rcLpWM"
-    },
-    {
-      "id": 92,
-      "name": "Colete Salva Vidas Infantil 20-30-40 Kg Jogá Cores Flutuação",
-      "category": "esporte",
-      "price": 99.9,
-      "original_price": 109,
-      "desconto": 8,
-      "economia": 9.099999999999994,
-      "preco_fmt": "R$ 99,90",
-      "original_fmt": "R$ 109,00",
-      "economia_fmt": "R$ 9,10",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_799978-MLB118315267279_092026-F-colete-salva-vidas-infantil-20-30-40-kg-joga-cores-flutuaco.jpg",
-      "affiliate_url": "https://meli.la/2qkyCmV"
     },
     {
       "id": 88,
