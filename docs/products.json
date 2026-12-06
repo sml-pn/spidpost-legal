@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T15:31:29.687Z",
-  "total": 44,
+  "updated_at": "2026-12-06T16:03:29.924Z",
+  "total": 43,
   "produtos": [
     {
       "id": 83,
@@ -211,20 +211,6 @@
       "economia_fmt": "R$ 200,40",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_928497-MLA97659078320_112025-F-mini-scooter-moto-eletrica-frente-e-re-bateria-6v-som-e-luz-cor-verde-claro-voltagem-do-carregador-127220v.jpg",
       "affiliate_url": "https://meli.la/2o2VA2o"
-    },
-    {
-      "id": 166,
-      "name": "Carrinho Utv Elétrico Infantil Bribri Rogue Racer 12v Azul Controle Remoto 127/220v",
-      "category": "brinquedos",
-      "price": 749,
-      "original_price": 1356.5,
-      "desconto": 45,
-      "economia": 607.5,
-      "preco_fmt": "R$ 749,00",
-      "original_fmt": "R$ 1.356,50",
-      "economia_fmt": "R$ 607,50",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_678056-MLA111030992770_052026-F-carrinho-utv-eletrico-infantil-bribri-rogue-racer-12v-azul-controle-remoto-127220v.jpg",
-      "affiliate_url": "https://meli.la/1mAC16p"
     },
     {
       "id": 142,
