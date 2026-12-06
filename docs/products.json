@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-06T01:31:28.629Z",
+  "updated_at": "2026-12-06T02:02:31.294Z",
   "total": 46,
   "produtos": [
+    {
+      "id": 93,
+      "name": "Colchão Inflável Com Apoio De Braço Poltrona Fashion Bestway Cor Azul",
+      "category": "esporte",
+      "price": 99.89,
+      "original_price": null,
+      "desconto": 0,
+      "economia": 0,
+      "preco_fmt": "R$ 99,89",
+      "original_fmt": null,
+      "economia_fmt": null,
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_972508-MLA106115704110_022026-F-colcho-inflavel-com-apoio-de-braco-poltrona-fashion-bestway-cor-azul.jpg",
+      "affiliate_url": "https://meli.la/2rBovBx"
+    },
     {
       "id": 74,
       "name": "Cortina Rolo Blackout De Medida 1,50x1,50 Escurecer Quarto Cor Branco",
@@ -449,20 +463,6 @@
       "economia_fmt": "R$ 8,97",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_822390-MLB110979961286_052026-F-6-boia-redonda-praia-piscina-inflavel-crianca-pool-party-rosa-verde-amarelo.jpg",
       "affiliate_url": "https://meli.la/1LVSxhD"
-    },
-    {
-      "id": 93,
-      "name": "Colchão Inflável Com Apoio De Braço Poltrona Fashion Bestway Cor Azul",
-      "category": "esporte",
-      "price": 99.89,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 99,89",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_972508-MLA106115704110_022026-F-colcho-inflavel-com-apoio-de-braco-poltrona-fashion-bestway-cor-azul.jpg",
-      "affiliate_url": "https://meli.la/2rBovBx"
     },
     {
       "id": 89,
