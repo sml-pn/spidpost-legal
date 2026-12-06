@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-06T16:31:37.745Z",
+  "updated_at": "2026-12-06T17:02:58.781Z",
   "total": 43,
   "produtos": [
+    {
+      "id": 84,
+      "name": "Escorredor De Louça Inox 2 Andares Preto Para 16 Pratos Com Bandeja E Bico Giratório 360º",
+      "category": "casa",
+      "price": 78.9,
+      "original_price": 149.9,
+      "desconto": 47,
+      "economia": 71,
+      "preco_fmt": "R$ 78,90",
+      "original_fmt": "R$ 149,90",
+      "economia_fmt": "R$ 71,00",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_994211-MLA114109946770_082026-F-escorredor-de-louca-inox-2-andares-preto-para-16-pratos-com-bandeja-e-bico-giratorio-360.jpg",
+      "affiliate_url": "https://meli.la/23qeaS9"
+    },
     {
       "id": 83,
       "name": "Escorredor Inox Organizador Louças 2andares Para Pia Cozinha",
@@ -533,20 +547,6 @@
       "economia_fmt": "R$ 6,20",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_857798-MLB119058871605_102026-F-organizador-retratil-multifuncional-para-pia-de-cozinha.jpg",
       "affiliate_url": "https://meli.la/1bfNc8V"
-    },
-    {
-      "id": 84,
-      "name": "Escorredor De Louça Inox 2 Andares Preto Para 16 Pratos Com Bandeja E Bico Giratório 360º",
-      "category": "casa",
-      "price": 78.9,
-      "original_price": 149.9,
-      "desconto": 47,
-      "economia": 71,
-      "preco_fmt": "R$ 78,90",
-      "original_fmt": "R$ 149,90",
-      "economia_fmt": "R$ 71,00",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_994211-MLA114109946770_082026-F-escorredor-de-louca-inox-2-andares-preto-para-16-pratos-com-bandeja-e-bico-giratorio-360.jpg",
-      "affiliate_url": "https://meli.la/23qeaS9"
     },
     {
       "id": 82,
