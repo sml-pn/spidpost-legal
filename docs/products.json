@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-12T09:01:19.023Z",
+  "updated_at": "2026-12-12T09:32:22.233Z",
   "total": 47,
   "produtos": [
+    {
+      "id": 73,
+      "name": "Quadro Decorativo Abstrato Geométrico Ecom Quadros Carvalho Infinite",
+      "category": "casa",
+      "price": 59.9,
+      "original_price": null,
+      "desconto": 0,
+      "economia": 0,
+      "preco_fmt": "R$ 59,90",
+      "original_fmt": null,
+      "economia_fmt": null,
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_612709-MLB117049020210_102026-F-quadro-decorativo-abstrato-geometrico-ecom-quadros-carvalho-infinite.jpg",
+      "affiliate_url": "https://meli.la/2HhKN17"
+    },
     {
       "id": 90,
       "name": "Guarda Sol Praia Grande Gigante 2,40m Proteção UV Corta Vento Respirável Altura Ajustável Verão Piscina Camping Pesca Cor Azul",
@@ -631,20 +645,6 @@
       "economia_fmt": "R$ 13,98",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_923929-MLA113941676060_072026-F-mangueira-jardim-30-metros-com-esguicho-trancada-mangueira-jardim-30m-metros-reforcada-flexivel-716-anti-mangueira-de-jardim-30-metros-dobra-irrigaco-quintal-poco-lavagem-duravel-lemont-web-verde.jpg",
       "affiliate_url": "https://meli.la/17X8wDM"
-    },
-    {
-      "id": 73,
-      "name": "Quadro Decorativo Abstrato Geométrico Ecom Quadros Carvalho Infinite",
-      "category": "casa",
-      "price": 59.9,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 59,90",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_612709-MLB117049020210_102026-F-quadro-decorativo-abstrato-geometrico-ecom-quadros-carvalho-infinite.jpg",
-      "affiliate_url": "https://meli.la/2HhKN17"
     },
     {
       "id": 64,
