@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-12T10:01:31.406Z",
+  "updated_at": "2026-12-12T10:33:41.149Z",
   "total": 47,
   "produtos": [
+    {
+      "id": 91,
+      "name": "Kit 10 Boia Flutuador Espaguete Macarrão Piscina Natação",
+      "category": "esporte",
+      "price": 63.9,
+      "original_price": 99.99,
+      "desconto": 36,
+      "economia": 36.089999999999996,
+      "preco_fmt": "R$ 63,90",
+      "original_fmt": "R$ 99,99",
+      "economia_fmt": "R$ 36,09",
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_814501-MLB105005584901_012026-F-kit-10-boia-flutuador-espaguete-macarro-piscina-nataco.jpg",
+      "affiliate_url": "https://meli.la/2pgQrWX"
+    },
     {
       "id": 73,
       "name": "Quadro Decorativo Abstrato Geométrico Ecom Quadros Carvalho Infinite",
@@ -463,20 +477,6 @@
       "economia_fmt": "R$ 36,47",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_714448-MLB49621601978_042022-F-varal-de-secar-roupa-aluminio-resistente-abas-mor-143m-cinza.jpg",
       "affiliate_url": "https://meli.la/2W2XyNu"
-    },
-    {
-      "id": 91,
-      "name": "Kit 10 Boia Flutuador Espaguete Macarrão Piscina Natação",
-      "category": "esporte",
-      "price": 63.9,
-      "original_price": 99.99,
-      "desconto": 36,
-      "economia": 36.089999999999996,
-      "preco_fmt": "R$ 63,90",
-      "original_fmt": "R$ 99,99",
-      "economia_fmt": "R$ 36,09",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_814501-MLB105005584901_012026-F-kit-10-boia-flutuador-espaguete-macarro-piscina-nataco.jpg",
-      "affiliate_url": "https://meli.la/2pgQrWX"
     },
     {
       "id": 87,
