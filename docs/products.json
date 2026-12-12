@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T14:31:35.223Z",
-  "total": 46,
+  "updated_at": "2026-12-12T15:03:25.223Z",
+  "total": 45,
   "produtos": [
     {
       "id": 81,
@@ -169,20 +169,6 @@
       "economia_fmt": "R$ 629,97",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_678056-MLA111030992770_052026-F-carrinho-utv-eletrico-infantil-bribri-rogue-racer-12v-azul-controle-remoto-127220v.jpg",
       "affiliate_url": "https://meli.la/1mAC16p"
-    },
-    {
-      "id": 165,
-      "name": "Jipe Infantil Elétrico 12v Carrinho Controle Remoto Música Cor Vermelho Voltagem Do Carregador 110v/220v Brinqkids 127/220v",
-      "category": "brinquedos",
-      "price": 861,
-      "original_price": 2100,
-      "desconto": 59,
-      "economia": 1239,
-      "preco_fmt": "R$ 861,00",
-      "original_fmt": "R$ 2.100,00",
-      "economia_fmt": "R$ 1.239,00",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_740437-MLA97652844734_112025-F-jipe-infantil-eletrico-12v-carrinho-controle-remoto-musica-cor-vermelho-voltagem-do-carregador-110v220v-brinqkids-127220v.jpg",
-      "affiliate_url": "https://meli.la/1vqcKLY"
     },
     {
       "id": 142,
