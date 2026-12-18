@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-18T23:01:49.724Z",
+  "updated_at": "2026-12-18T23:32:53.088Z",
   "total": 47,
   "produtos": [
+    {
+      "id": 89,
+      "name": "Cadeira Alta Alumínio Praia Lazer Descanço 110kg Azul Azul-marinho",
+      "category": "casa",
+      "price": 71,
+      "original_price": null,
+      "desconto": 0,
+      "economia": 0,
+      "preco_fmt": "R$ 71,00",
+      "original_fmt": null,
+      "economia_fmt": null,
+      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_852629-MLA110973749988_052026-F-cadeira-alta-aluminio-praia-lazer-descanco-110kg-azul-azul-marinho.jpg",
+      "affiliate_url": "https://meli.la/2rcLpWM"
+    },
     {
       "id": 84,
       "name": "Escorredor De Louça Inox 2 Andares Preto Para 16 Pratos Com Bandeja E Bico Giratório 360º",
@@ -491,20 +505,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_813413-MLB97914246446_112025-F-boia-colete-salva-vidas-infantil-boia-praia-piscina-original.jpg",
       "affiliate_url": "https://meli.la/1jA95ST"
-    },
-    {
-      "id": 89,
-      "name": "Cadeira Alta Alumínio Praia Lazer Descanço 110kg Azul Azul-marinho",
-      "category": "casa",
-      "price": 71,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 71,00",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_852629-MLA110973749988_052026-F-cadeira-alta-aluminio-praia-lazer-descanco-110kg-azul-azul-marinho.jpg",
-      "affiliate_url": "https://meli.la/2rcLpWM"
     },
     {
       "id": 92,
