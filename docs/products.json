@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T22:01:51.168Z",
-  "total": 48,
+  "updated_at": "2026-12-18T22:33:13.549Z",
+  "total": 47,
   "produtos": [
     {
       "id": 84,
@@ -127,20 +127,6 @@
       "economia_fmt": "R$ 26,71",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_934565-MLB112916670095_062026-F-cerca-retratil-barreira-seguranca-bebe-animais-estima-15078.webp",
       "affiliate_url": "https://meli.la/2btSeRP"
-    },
-    {
-      "id": 175,
-      "name": "Kit 2 Óculos De Proteção Epi Ampla Visão Segurança Spider Ca",
-      "category": "outros",
-      "price": 25.74,
-      "original_price": 50,
-      "desconto": 49,
-      "economia": 24.26,
-      "preco_fmt": "R$ 25,74",
-      "original_fmt": "R$ 50,00",
-      "economia_fmt": "R$ 24,26",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_800232-MLB120147709390_112026-F-kit-2-oculos-de-protecao-epi-ampla-visao-seguranca-spider-ca.webp",
-      "affiliate_url": "https://meli.la/2cmkZaJ"
     },
     {
       "id": 172,
