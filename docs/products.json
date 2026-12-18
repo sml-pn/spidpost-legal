@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T19:31:40.955Z",
-  "total": 49,
+  "updated_at": "2026-12-18T20:03:57.204Z",
+  "total": 48,
   "produtos": [
     {
       "id": 81,
@@ -127,20 +127,6 @@
       "economia_fmt": "R$ 24,26",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_800232-MLB120147709390_112026-F-kit-2-oculos-de-protecao-epi-ampla-visao-seguranca-spider-ca.webp",
       "affiliate_url": "https://meli.la/2cmkZaJ"
-    },
-    {
-      "id": 174,
-      "name": "Fogão Cooktop Elétrico Elgin 2 Bocas 2000w Preto",
-      "category": "outros",
-      "price": 99.16,
-      "original_price": 145.83,
-      "desconto": 32,
-      "economia": 46.670000000000016,
-      "preco_fmt": "R$ 99,16",
-      "original_fmt": "R$ 145,83",
-      "economia_fmt": "R$ 46,67",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_708484-MLA95714020490_102025-F.webp",
-      "affiliate_url": "https://meli.la/2Eicqa7"
     },
     {
       "id": 172,
