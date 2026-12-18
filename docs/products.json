@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T15:01:27.831Z",
-  "total": 51,
+  "updated_at": "2026-12-18T15:33:36.316Z",
+  "total": 50,
   "produtos": [
     {
       "id": 74,
@@ -211,20 +211,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_933173-MLA95675345048_102025-F-mini-moto-eletrica-infantil-6v-preto-triciclo-3-rodas-com-luz-e-sons.jpg",
       "affiliate_url": "https://meli.la/1kdFADU"
-    },
-    {
-      "id": 167,
-      "name": "Mini Scooter Moto Elétrica Frente E Ré Bateria 6v Som E Luz Cor Verde-claro Voltagem Do Carregador 127/220v",
-      "category": "brinquedos",
-      "price": 429.9,
-      "original_price": 630.3,
-      "desconto": 32,
-      "economia": 200.39999999999998,
-      "preco_fmt": "R$ 429,90",
-      "original_fmt": "R$ 630,30",
-      "economia_fmt": "R$ 200,40",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_928497-MLA97659078320_112025-F-mini-scooter-moto-eletrica-frente-e-re-bateria-6v-som-e-luz-cor-verde-claro-voltagem-do-carregador-127220v.jpg",
-      "affiliate_url": "https://meli.la/2o2VA2o"
     },
     {
       "id": 166,
