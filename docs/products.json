@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T17:31:17.030Z",
-  "total": 50,
+  "updated_at": "2026-12-18T17:53:48.497Z",
+  "total": 49,
   "produtos": [
     {
       "id": 78,
@@ -127,20 +127,6 @@
       "economia_fmt": "R$ 46,67",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_708484-MLA95714020490_102025-F.webp",
       "affiliate_url": "https://meli.la/2Eicqa7"
-    },
-    {
-      "id": 173,
-      "name": "Fogão Cooktop Fogareiro Elétrico 2 Bocas Portátil 110 E 220v Preto 127v",
-      "category": "outros",
-      "price": 61.29,
-      "original_price": 70.9,
-      "desconto": 14,
-      "economia": 9.610000000000007,
-      "preco_fmt": "R$ 61,29",
-      "original_fmt": "R$ 70,90",
-      "economia_fmt": "R$ 9,61",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_995868-MLB121096339832_122026-F-fogo-cooktop-fogareiro-eletrico-2-bocas-portatil-110-e-220v-preto-127v.webp",
-      "affiliate_url": "https://meli.la/2dUTtMy"
     },
     {
       "id": 172,
