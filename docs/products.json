@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T01:08:06.348Z",
-  "total": 46,
+  "updated_at": "2026-12-19T01:33:01.048Z",
+  "total": 45,
   "produtos": [
     {
       "id": 89,
@@ -113,20 +113,6 @@
       "economia_fmt": "R$ 36,09",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_814501-MLB105005584901_012026-F-kit-10-boia-flutuador-espaguete-macarro-piscina-nataco.jpg",
       "affiliate_url": "https://meli.la/2pgQrWX"
-    },
-    {
-      "id": 177,
-      "name": "Porteiro Eletronico Agl P10x Wifi 1102048",
-      "category": "casa",
-      "price": 242.99,
-      "original_price": 303.6,
-      "desconto": 20,
-      "economia": 60.610000000000014,
-      "preco_fmt": "R$ 242,99",
-      "original_fmt": "R$ 303,60",
-      "economia_fmt": "R$ 60,61",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_789762-MLA82961507835_032025-F.webp",
-      "affiliate_url": "https://meli.la/1ArTnjC"
     },
     {
       "id": 172,
