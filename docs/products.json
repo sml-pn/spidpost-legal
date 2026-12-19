@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T11:31:55.095Z",
-  "total": 43,
+  "updated_at": "2026-12-19T12:03:23.478Z",
+  "total": 42,
   "produtos": [
     {
       "id": 89,
@@ -71,20 +71,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_618787-MLA105096598657_012026-F-cortina-rolo-blackout-de-medida-150x150-escurecer-quarto-cor-branco.jpg",
       "affiliate_url": "https://meli.la/2xsKLqP"
-    },
-    {
-      "id": 93,
-      "name": "Colchão Inflável Com Apoio De Braço Poltrona Fashion Bestway Cor Azul",
-      "category": "esporte",
-      "price": 99.89,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 99,89",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_972508-MLA106115704110_022026-F-colcho-inflavel-com-apoio-de-braco-poltrona-fashion-bestway-cor-azul.jpg",
-      "affiliate_url": "https://meli.la/2rBovBx"
     },
     {
       "id": 172,
