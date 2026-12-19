@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T00:01:34.640Z",
-  "total": 47,
+  "updated_at": "2026-12-19T00:33:18.217Z",
+  "total": 46,
   "produtos": [
     {
       "id": 89,
@@ -127,20 +127,6 @@
       "economia_fmt": "R$ 60,61",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_789762-MLA82961507835_032025-F.webp",
       "affiliate_url": "https://meli.la/1ArTnjC"
-    },
-    {
-      "id": 176,
-      "name": "Cerca Retrátil Barreira Segurança Bebê Animais Estima 150×78",
-      "category": "outros",
-      "price": 35.29,
-      "original_price": 62,
-      "desconto": 43,
-      "economia": 26.71,
-      "preco_fmt": "R$ 35,29",
-      "original_fmt": "R$ 62,00",
-      "economia_fmt": "R$ 26,71",
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_934565-MLB112916670095_062026-F-cerca-retratil-barreira-seguranca-bebe-animais-estima-15078.webp",
-      "affiliate_url": "https://meli.la/2btSeRP"
     },
     {
       "id": 172,
