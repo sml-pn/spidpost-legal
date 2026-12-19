@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T12:41:59.525Z",
-  "total": 42,
+  "updated_at": "2026-12-19T13:02:38.232Z",
+  "total": 41,
   "produtos": [
     {
       "id": 89,
@@ -57,20 +57,6 @@
       "economia_fmt": null,
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_850654-MLB114296752989_072026-F-suporte-organizador-8-xicaras-suspenso-armario-prateleira-branco.jpg",
       "affiliate_url": "https://meli.la/2JKSBL5"
-    },
-    {
-      "id": 74,
-      "name": "Cortina Rolo Blackout De Medida 1,50x1,50 Escurecer Quarto Cor Branco",
-      "category": "casa",
-      "price": 126,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 126,00",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_618787-MLA105096598657_012026-F-cortina-rolo-blackout-de-medida-150x150-escurecer-quarto-cor-branco.jpg",
-      "affiliate_url": "https://meli.la/2xsKLqP"
     },
     {
       "id": 172,
