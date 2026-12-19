@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T14:31:33.080Z",
-  "total": 41,
+  "updated_at": "2026-12-19T15:02:52.580Z",
+  "total": 40,
   "produtos": [
     {
       "id": 89,
@@ -43,20 +43,6 @@
       "economia_fmt": "R$ 56,04",
       "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_637297-MLA111587088063_052026-F-organizador-de-armario-de-cozinha-kit-com-5-organizadores-branco.jpg",
       "affiliate_url": "https://meli.la/1yPQ5Tx"
-    },
-    {
-      "id": 78,
-      "name": "Suporte Organizador 8 Xícaras Suspenso Armário Prateleira",
-      "category": "casa",
-      "price": 20.15,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 20,15",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_850654-MLB114296752989_072026-F-suporte-organizador-8-xicaras-suspenso-armario-prateleira-branco.jpg",
-      "affiliate_url": "https://meli.la/2JKSBL5"
     },
     {
       "id": 172,
