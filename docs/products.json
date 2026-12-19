@@ -1,21 +1,7 @@
 {
-  "updated_at": "2026-12-19T17:31:35.142Z",
-  "total": 38,
+  "updated_at": "2026-12-19T18:02:45.567Z",
+  "total": 37,
   "produtos": [
-    {
-      "id": 89,
-      "name": "Cadeira Alta Alumínio Praia Lazer Descanço 110kg Azul Azul-marinho",
-      "category": "casa",
-      "price": 71,
-      "original_price": null,
-      "desconto": 0,
-      "economia": 0,
-      "preco_fmt": "R$ 71,00",
-      "original_fmt": null,
-      "economia_fmt": null,
-      "thumbnail": "https://http2.mlstatic.com/D_NQ_NP_2X_852629-MLA110973749988_052026-F-cadeira-alta-aluminio-praia-lazer-descanco-110kg-azul-azul-marinho.jpg",
-      "affiliate_url": "https://meli.la/2rcLpWM"
-    },
     {
       "id": 172,
       "name": "Protetor De Couro Cabeludo Tubarão Profissional 100ml",
